@@ -1,0 +1,44 @@
+{
+    "phones": [
+      {
+        "name": "Iphone 17 pro",
+        "price": "1600"
+      },
+      {
+        "name": "Samsung S25",
+        "price": "1500"
+      },
+      {
+        "name": "Xiaomi 15 Pro",
+        "price": "1200"
+      }
+    ],
+      "furniture": [
+      {
+        "name": "Desk",
+        "price": "400"
+      },
+      {
+        "name": "Sofa",
+        "price": "500"
+      },
+      {
+        "name": "Chair",
+        "price": "50"
+      }
+    ],
+      "fashion": [
+      {
+        "name": "T-Shirt",
+        "price": "40"
+      },
+      {
+        "name": "Zara jacket",
+        "price": "100"
+      },
+      {
+        "name": "Shoes",
+        "price": "100"
+      }
+    ]
+}
